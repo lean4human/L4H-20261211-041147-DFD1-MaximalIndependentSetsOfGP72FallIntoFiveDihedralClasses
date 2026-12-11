@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-041147-DFD1-MaximalIndependentSetsOfGP72FallIntoFiveDihedralClasses",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $H=\\mathrm{GP}(7,2)$ have vertices $a_i,b_i$ ($i\\in\\mathbb Z/7$) and edges $a_ia_{i+1}$, $a_ib_i$, $b_ib_{i+2}$. Every maximal independent set $L$ of $H$ is the image of one of the following five sets under a map $a_i\\mapsto a_{si+c}$, $b_i\\mapsto b_{si+c}$ with $s=\\pm1$, $c\\in\\mathbb Z/7$. Each row lists (indices of $a$'s, indices of $b$'s): I $(\\{0,2,4\\},\\{1,5\\})$; II $(\\{0,2,4\\},\\{5,6\\})$; III $(\\{0,2\\},\\{1,4,5\\})$; IV $(\\{0,3\\},\\{1,2,5\\})$; V $(\\{0,3\\},\\{1,4,5\\})$.",
+          "title": "Maximal independent sets of GP(7,2) fall into five dihedral classes",
+          "value": "It reduces a search over all independent sets of a 14-vertex graph to five representatives, which is what makes the residual-order computation checkable by hand.\n\nThe proof is an elementary case analysis on the number of outer-cycle vertices in the maximal independent set, which is 2 or 3. For each case it describes the maximal choices of inner vertices, which are maximal independent sets in a short path-like structure on four vertices. It then groups the resulting sets by the dihedral symmetry."
+        },
+        "zh": {
+          "statement": "设 $H=\\mathrm{GP}(7,2)$,顶点为 $a_i,b_i$($i\\in\\mathbb Z/7$),边为 $a_ia_{i+1}$、$a_ib_i$、$b_ib_{i+2}$。$H$ 的每个极大独立集 $L$ 都是下列五个集合之一在映射 $a_i\\mapsto a_{si+c}$、$b_i\\mapsto b_{si+c}$($s=\\pm1$,$c\\in\\mathbb Z/7$)下的像。每行给出($a$ 的下标集,$b$ 的下标集):I $(\\{0,2,4\\},\\{1,5\\})$;II $(\\{0,2,4\\},\\{5,6\\})$;III $(\\{0,2\\},\\{1,4,5\\})$;IV $(\\{0,3\\},\\{1,2,5\\})$;V $(\\{0,3\\},\\{1,4,5\\})$。",
+          "title": "GP(7,2) 的极大独立集分为五个二面体类",
+          "value": "它把对 14 个顶点的图的全部独立集的搜索化为五个代表元,使剩余阶数的计算可以手工验证。\n\n证明是按极大独立集中外圈顶点的个数(为 2 或 3)进行的初等分情形讨论。对每种情形刻画内圈顶点的极大选择,这归结为四个顶点上的类路径结构的极大独立集。最后按二面体对称对所得集合归类。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 82–84, 126, 127, 128, 129, 130",
+        "path": "README.md",
+        "prior_credit": "Proved by Haobo Ma and Wenlin Zhang.",
+        "revision": "eff3406e6dc949502b42627975ad9dd9c8a518a9",
+        "sha256": "599375293d043c5193974bba561c61dc729731314e2cce58b82c11656d7e6bda"
+      },
+      "state": "preparing",
+      "target_digest": "5b61241dcfd8cd906a9c1b482a6df82525d7641417762a1c3ee397935684f8a6"
+    }
+  }
 }
